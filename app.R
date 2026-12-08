@@ -69,9 +69,10 @@ get_dept_group <- function(department) {
     department %in% c("COM", "GSS") ~ "Communication Studies + Gender and Sexuality Studies",
     department %in% c("EDU", "RUS") ~ "Educational Studies + Russian Studies",
     department %in% c("FMS", "DIG", "ARB") ~ "Film, Media, and Digital Studies + Arab Studies",
-    department %in% c("FRE", "LAS") ~ "French and Francophone Studies + Latin American Studies",
+    department %in% c("FRE", "LAS") ~ "French and Francophone Studies + Latin American, Latinx, & Caribbean Studies",
     department %in% c("GER", "THE") ~ "German Studies + Theatre",
     department %in% c("MUS", "LIT") ~ "Music + Global Literary Theory",
+    department %in% c("SPA", "LNG") ~ "Hispanic Studies + Linguistics"
     .default = department
   )
 }
@@ -157,8 +158,8 @@ ui <- fluidPage(
         "term_filter",
         label = "Academic Term",
         choices = list(
-          `Fall 2026`   = "202601",
-          `Spring 2027` = "202602"
+          `Fall 2027`   = "202701",
+          `Spring 2028` = "202702"
         )
       )
     ),
