@@ -72,7 +72,7 @@ get_dept_group <- function(department) {
     department %in% c("FRE", "LAS") ~ "French and Francophone Studies + Latin American, Latinx, & Caribbean Studies",
     department %in% c("GER", "THE") ~ "German Studies + Theatre",
     department %in% c("MUS", "LIT") ~ "Music + Global Literary Theory",
-    department %in% c("SPA", "LNG") ~ "Hispanic Studies + Linguistics"
+    department %in% c("SPA", "LNG") ~ "Hispanic Studies + Linguistics",
     .default = department
   )
 }
@@ -336,7 +336,7 @@ server <- function(input, output, session) {
         keyDeptCrse,
         startTime = firstNonStandardMeetingTime_startTime,
         endTime = firstNonStandardMeetingTime_endTime,
-        meetDays1:meetDays5,
+        meetDays1:meetDays5
       ) |>
       pivot_longer(
         !keyDeptCrse:endTime,
@@ -354,7 +354,7 @@ server <- function(input, output, session) {
         keyDeptCrse,
         startTime = secondNonStandardMeetingTime_startTime,
         endTime = secondNonStandardMeetingTime_endTime,
-        meetDays1:meetDays5,
+        meetDays1:meetDays5
       ) |>
       pivot_longer(
         !keyDeptCrse:endTime,
